@@ -1,0 +1,662 @@
+[
+  {
+    "user_id": 14,
+    "name": "Jessica Hayes",
+    "country": "Germany",
+    "signup_date": "2026-04-19"
+  },
+  {
+    "user_id": 46,
+    "name": "Randy Moyer",
+    "country": "Germany",
+    "signup_date": "2026-01-24"
+  },
+  {
+    "user_id": 75,
+    "name": "James Gill",
+    "country": "ES",
+    "signup_date": "2026-04-05"
+  },
+  {
+    "user_id": 34,
+    "name": "Mark Chen",
+    "country": "ES",
+    "signup_date": "2026-05-04"
+  },
+  {
+    "user_id": 19,
+    "name": "Ronald Johnson",
+    "country": "FR",
+    "signup_date": "2026-03-23"
+  },
+  {
+    "user_id": 94,
+    "name": "Theresa Oliver",
+    "country": "IT",
+    "signup_date": "2026-04-03"
+  },
+  {
+    "user_id": 81,
+    "name": "Raymond Hunt",
+    "country": "FR",
+    "signup_date": "2026-05-12"
+  },
+  {
+    "user_id": 61,
+    "name": "Kelly Maynard",
+    "country": "IT",
+    "signup_date": ""
+  },
+  {
+    "user_id": 26,
+    "name": "Michael Green",
+    "country": "IT",
+    "signup_date": "2026-02-18"
+  },
+  {
+    "user_id": 6,
+    "name": "Victor Cervantes",
+    "country": "France",
+    "signup_date": "2026-02-18"
+  },
+  {
+    "user_id": 39,
+    "name": "Oscar Baker",
+    "country": "IT",
+    "signup_date": "2026-02-07"
+  },
+  {
+    "user_id": 26,
+    "name": "Michael Green",
+    "country": "IT",
+    "signup_date": "2026-02-18"
+  },
+  {
+    "user_id": 58,
+    "name": "Marcus Moore",
+    "country": "CA",
+    "signup_date": "2026-01-11"
+  },
+  {
+    "user_id": 2,
+    "name": "Sean Hutchinson",
+    "country": "ES",
+    "signup_date": "2026-04-24"
+  },
+  {
+    "user_id": 30,
+    "name": "Aaron Bradshaw",
+    "country": "LB",
+    "signup_date": "2026-05-07"
+  },
+  {
+    "user_id": 22,
+    "name": "Ronald Kim",
+    "country": "DE",
+    "signup_date": "2026-03-31"
+  },
+  {
+    "user_id": 36,
+    "name": null,
+    "country": "LB",
+    "signup_date": "2026-02-15"
+  },
+  {
+    "user_id": 32,
+    "name": "Dustin Huff MD",
+    "country": "DE",
+    "signup_date": "2026-03-22"
+  },
+  {
+    "user_id": 15,
+    "name": "Dawn Collins",
+    "country": "DE",
+    "signup_date": "2026-01-29"
+  },
+  {
+    "user_id": 13,
+    "name": "Lonnie Dougherty",
+    "country": "FR",
+    "signup_date": "2026-03-27"
+  },
+  {
+    "user_id": 98,
+    "name": "Kristina Lopez",
+    "country": "France",
+    "signup_date": "2026-05-04"
+  },
+  {
+    "user_id": 22,
+    "name": "Ronald Kim",
+    "country": "DE",
+    "signup_date": "2026-03-31"
+  },
+  {
+    "user_id": 52,
+    "name": "Margaret Brown",
+    "country": "US",
+    "signup_date": "2026-04-10"
+  },
+  {
+    "user_id": 1,
+    "name": "Christian Chapman",
+    "country": "ES",
+    "signup_date": "2026-05-15"
+  },
+  {
+    "user_id": 96,
+    "name": "Ann Perkins",
+    "country": "FR",
+    "signup_date": ""
+  },
+  {
+    "user_id": 28,
+    "name": "Nicholas Reeves",
+    "country": "US",
+    "signup_date": "2026-01-15"
+  },
+  {
+    "user_id": 76,
+    "name": "David Chang",
+    "country": "ES",
+    "signup_date": "2026-04-20"
+  },
+  {
+    "user_id": 54,
+    "name": "Leah Boyer",
+    "country": "LB",
+    "signup_date": "2026-05-10"
+  },
+  {
+    "user_id": 3,
+    "name": "Deborah Collins",
+    "country": "CA",
+    "signup_date": "2026-04-10"
+  },
+  {
+    "user_id": 66,
+    "name": "Caleb Espinoza",
+    "country": "LB",
+    "signup_date": "2026-03-05"
+  },
+  {
+    "user_id": 31,
+    "name": "Cory Rosales",
+    "country": "FR",
+    "signup_date": "2026-02-08"
+  },
+  {
+    "user_id": 77,
+    "name": "Emily Knox",
+    "country": "US",
+    "signup_date": "2026-02-03"
+  },
+  {
+    "user_id": 23,
+    "name": "Brent Quinn",
+    "country": "LB",
+    "signup_date": "2026-02-01"
+  },
+  {
+    "user_id": 9,
+    "name": "Robin Conway",
+    "country": "Germany",
+    "signup_date": "2026-01-13"
+  },
+  {
+    "user_id": 88,
+    "name": "Katherine Ramirez",
+    "country": "US",
+    "signup_date": "2026-05-03"
+  },
+  {
+    "user_id": 71,
+    "name": "Meghan Brown",
+    "country": "france",
+    "signup_date": ""
+  },
+  {
+    "user_id": 8,
+    "name": "Christopher Perry",
+    "country": "france",
+    "signup_date": "2026-01-10"
+  },
+  {
+    "user_id": 7,
+    "name": "David Morales",
+    "country": "France",
+    "signup_date": "2026-05-13"
+  },
+  {
+    "user_id": 68,
+    "name": "Mary Ramos",
+    "country": "LB",
+    "signup_date": "2026-04-28"
+  },
+  {
+    "user_id": 84,
+    "name": "Nancy Garrett",
+    "country": "IT",
+    "signup_date": "2026-04-05"
+  },
+  {
+    "user_id": 17,
+    "name": "Robert Coffey",
+    "country": "ES",
+    "signup_date": "2026-01-27"
+  },
+  {
+    "user_id": 95,
+    "name": "Rose Gonzalez",
+    "country": "ES",
+    "signup_date": "2026-03-01"
+  },
+  {
+    "user_id": 89,
+    "name": "Daniel Wright",
+    "country": "Germany",
+    "signup_date": "2026-03-13"
+  },
+  {
+    "user_id": 50,
+    "name": "Kristen Sanchez",
+    "country": "ES",
+    "signup_date": "2026-05-10"
+  },
+  {
+    "user_id": 51,
+    "name": null,
+    "country": "ES",
+    "signup_date": "2026-03-27"
+  },
+  {
+    "user_id": 11,
+    "name": "Richard Foley",
+    "country": "IT",
+    "signup_date": "2026-01-04"
+  },
+  {
+    "user_id": 24,
+    "name": "Patricia Tran",
+    "country": "FR",
+    "signup_date": "2026-03-13"
+  },
+  {
+    "user_id": 20,
+    "name": "Karla Chambers",
+    "country": "US",
+    "signup_date": "2026-04-30"
+  },
+  {
+    "user_id": 87,
+    "name": "Pamela Castro",
+    "country": "DE",
+    "signup_date": "2026-01-31"
+  },
+  {
+    "user_id": 27,
+    "name": "Kyle Wagner",
+    "country": "FR",
+    "signup_date": ""
+  },
+  {
+    "user_id": 60,
+    "name": "Kyle Best",
+    "country": "CA",
+    "signup_date": "2026-04-18"
+  },
+  {
+    "user_id": 44,
+    "name": "Meghan Rice",
+    "country": "FR",
+    "signup_date": "2026-04-10"
+  },
+  {
+    "user_id": 51,
+    "name": null,
+    "country": "ES",
+    "signup_date": "2026-03-27"
+  },
+  {
+    "user_id": 33,
+    "name": "Lisa Elliott",
+    "country": "US",
+    "signup_date": "2026-04-01"
+  },
+  {
+    "user_id": 73,
+    "name": "Donna Young",
+    "country": "DE",
+    "signup_date": "2026-04-30"
+  },
+  {
+    "user_id": 90,
+    "name": "William Brown",
+    "country": "DE",
+    "signup_date": "2026-03-28"
+  },
+  {
+    "user_id": 43,
+    "name": "Ronald Howell",
+    "country": "Germany",
+    "signup_date": "2026-04-07"
+  },
+  {
+    "user_id": 5,
+    "name": "Wayne Ball",
+    "country": "CA",
+    "signup_date": "2026-02-08"
+  },
+  {
+    "user_id": 42,
+    "name": null,
+    "country": "LB",
+    "signup_date": "2026-02-28"
+  },
+  {
+    "user_id": 0,
+    "name": "Jay Martin",
+    "country": "ES",
+    "signup_date": "2026-04-14"
+  },
+  {
+    "user_id": 45,
+    "name": "Christopher Ray",
+    "country": "DE",
+    "signup_date": "2026-01-19"
+  },
+  {
+    "user_id": 47,
+    "name": null,
+    "country": "DE",
+    "signup_date": "2026-03-06"
+  },
+  {
+    "user_id": 11,
+    "name": "Richard Foley",
+    "country": "IT",
+    "signup_date": "2026-01-04"
+  },
+  {
+    "user_id": 83,
+    "name": "Mr. Douglas Alvarez",
+    "country": "IT",
+    "signup_date": "2026-01-06"
+  },
+  {
+    "user_id": 25,
+    "name": "Natasha Smith",
+    "country": "CA",
+    "signup_date": "2026-05-12"
+  },
+  {
+    "user_id": 81,
+    "name": "Raymond Hunt",
+    "country": "FR",
+    "signup_date": "2026-05-12"
+  },
+  {
+    "user_id": 65,
+    "name": "Daniel Burke",
+    "country": "Germany",
+    "signup_date": "2026-03-17"
+  },
+  {
+    "user_id": 78,
+    "name": "Katherine Nguyen",
+    "country": "FR",
+    "signup_date": "2026-02-13"
+  },
+  {
+    "user_id": 29,
+    "name": "Brian Woods",
+    "country": "US",
+    "signup_date": "2026-02-20"
+  },
+  {
+    "user_id": 86,
+    "name": "Joseph Garcia",
+    "country": "CA",
+    "signup_date": "2026-04-21"
+  },
+  {
+    "user_id": 63,
+    "name": "Mark Tate",
+    "country": "LB",
+    "signup_date": "2026-04-26"
+  },
+  {
+    "user_id": 38,
+    "name": null,
+    "country": "france",
+    "signup_date": "2026-04-21"
+  },
+  {
+    "user_id": 38,
+    "name": null,
+    "country": "france",
+    "signup_date": "2026-04-21"
+  },
+  {
+    "user_id": 41,
+    "name": "Earl Mora",
+    "country": "Germany",
+    "signup_date": "2026-04-11"
+  },
+  {
+    "user_id": 80,
+    "name": "Thomas Bradshaw",
+    "country": "France",
+    "signup_date": "2026-05-03"
+  },
+  {
+    "user_id": 4,
+    "name": "Brian Garcia",
+    "country": "CA",
+    "signup_date": "2026-04-17"
+  },
+  {
+    "user_id": 92,
+    "name": "Annette Perez",
+    "country": "US",
+    "signup_date": "2026-02-10"
+  },
+  {
+    "user_id": 88,
+    "name": "Katherine Ramirez",
+    "country": "US",
+    "signup_date": "2026-05-03"
+  },
+  {
+    "user_id": 40,
+    "name": "Daniel Ramirez",
+    "country": "ES",
+    "signup_date": "2026-05-10"
+  },
+  {
+    "user_id": 13,
+    "name": "Lonnie Dougherty",
+    "country": "FR",
+    "signup_date": "2026-03-27"
+  },
+  {
+    "user_id": 37,
+    "name": "Marie Watson",
+    "country": "France",
+    "signup_date": "2026-03-23"
+  },
+  {
+    "user_id": 74,
+    "name": "Michael Gomez",
+    "country": "france",
+    "signup_date": "2026-01-27"
+  },
+  {
+    "user_id": 35,
+    "name": "Mark Acosta",
+    "country": "US",
+    "signup_date": "2026-02-05"
+  },
+  {
+    "user_id": 59,
+    "name": "Victoria Becker",
+    "country": "FR",
+    "signup_date": ""
+  },
+  {
+    "user_id": 85,
+    "name": null,
+    "country": "ES",
+    "signup_date": "2026-01-04"
+  },
+  {
+    "user_id": 57,
+    "name": "Fernando Maldonado",
+    "country": "IT",
+    "signup_date": "2026-02-03"
+  },
+  {
+    "user_id": 93,
+    "name": "Beth Smith",
+    "country": "France",
+    "signup_date": "2026-05-14"
+  },
+  {
+    "user_id": 56,
+    "name": "Margaret Carney",
+    "country": "FR",
+    "signup_date": "2026-05-15"
+  },
+  {
+    "user_id": 82,
+    "name": "Tina Kelly",
+    "country": "LB",
+    "signup_date": "2026-02-01"
+  },
+  {
+    "user_id": 21,
+    "name": "Caleb Conley",
+    "country": "ES",
+    "signup_date": "2026-03-24"
+  },
+  {
+    "user_id": 18,
+    "name": "Charles Parker",
+    "country": "DE",
+    "signup_date": "2026-01-10"
+  },
+  {
+    "user_id": 18,
+    "name": "Charles Parker",
+    "country": "DE",
+    "signup_date": "2026-01-10"
+  },
+  {
+    "user_id": 53,
+    "name": "Frank Kent",
+    "country": "ES",
+    "signup_date": "2026-03-13"
+  },
+  {
+    "user_id": 99,
+    "name": "Denise Goodwin",
+    "country": "france",
+    "signup_date": "2026-01-20"
+  },
+  {
+    "user_id": 16,
+    "name": "Angela Terry",
+    "country": "LB",
+    "signup_date": "2026-01-21"
+  },
+  {
+    "user_id": 72,
+    "name": "Ryan Greene",
+    "country": "US",
+    "signup_date": "2026-02-11"
+  },
+  {
+    "user_id": 91,
+    "name": "Michael Hoffman",
+    "country": "LB",
+    "signup_date": "2026-03-16"
+  },
+  {
+    "user_id": 70,
+    "name": "Kimberly Moore",
+    "country": "FR",
+    "signup_date": "2026-04-09"
+  },
+  {
+    "user_id": 55,
+    "name": null,
+    "country": "ES",
+    "signup_date": "2026-03-23"
+  },
+  {
+    "user_id": 64,
+    "name": "Michael Barr",
+    "country": "ES",
+    "signup_date": "2026-01-16"
+  },
+  {
+    "user_id": 62,
+    "name": "Ronald Jefferson",
+    "country": "US",
+    "signup_date": "2026-02-16"
+  },
+  {
+    "user_id": 12,
+    "name": "Heather Morris",
+    "country": "FR",
+    "signup_date": ""
+  },
+  {
+    "user_id": 48,
+    "name": null,
+    "country": "DE",
+    "signup_date": "2026-04-07"
+  },
+  {
+    "user_id": 97,
+    "name": "Kimberly Jackson",
+    "country": "IT",
+    "signup_date": "2026-05-16"
+  },
+  {
+    "user_id": 10,
+    "name": "Michelle Espinoza",
+    "country": "France",
+    "signup_date": "2026-04-16"
+  },
+  {
+    "user_id": 69,
+    "name": "Tim Ramirez",
+    "country": "Germany",
+    "signup_date": "2026-04-23"
+  },
+  {
+    "user_id": 79,
+    "name": "Natasha Mccullough",
+    "country": "US",
+    "signup_date": "2026-04-05"
+  },
+  {
+    "user_id": 49,
+    "name": "Jody Barton",
+    "country": "CA",
+    "signup_date": "2026-01-18"
+  },
+  {
+    "user_id": 83,
+    "name": "Mr. Douglas Alvarez",
+    "country": "IT",
+    "signup_date": "2026-01-06"
+  },
+  {
+    "user_id": 67,
+    "name": "Pamela York",
+    "country": "ES",
+    "signup_date": "2026-01-31"
+  }
+]

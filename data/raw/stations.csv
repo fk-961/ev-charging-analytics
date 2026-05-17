@@ -1,0 +1,56 @@
+station_id,city,country,operator
+33,Toronto,LB,Shell
+36,Paris,CA,Tesla
+4,Rome,ES,Ionity
+31,Madrid,LB,Ionity
+49,Madrid,FRANCE,Ionity
+17, Rome ,DE,Shell
+39,Toronto,IT,Ionity
+29,Madrid,LB,Tesla
+41,Paris,FR,Shell
+37,Paris,LB,Ionity
+28, Madrid ,LB,Tesla
+47,Madrid,IT,Ionity
+21,Berlin,IT,Shell
+12,Madrid,IT,Ionity
+45,Toronto,LB,Ionity
+27,Paris,DE,FastCharge
+20,Toronto,US,Shell
+35,Berlin,DE,Tesla
+34,Rome,FRANCE,Ionity
+44,Toronto,Germany,Ionity
+37,Paris,LB,Ionity
+40,Madrid,FRANCE,Shell
+19,Madrid,ES,
+16,Berlin,FR,Tesla
+15,Paris,FR,Shell
+24,Rome,FR,FastCharge
+34,Rome,FRANCE,Ionity
+6,Madrid,FRANCE,Tesla
+32,Madrid,ES,FastCharge
+3,Madrid,FR,FastCharge
+8,Madrid,ES,Tesla
+30,Madrid,Germany,Shell
+26,Berlin,CA,Shell
+43, Berlin ,IT,Ionity
+7,Paris,ES,FastCharge
+5,Paris,ES,
+1,Rome,CA,Ionity
+16,Berlin,FR,Tesla
+18,Madrid,CA,Tesla
+22,Toronto,DE,Tesla
+11,Rome,DE,Tesla
+0,Madrid,IT,Tesla
+48,Toronto,France,Shell
+9, Toronto ,LB,Ionity
+14,Rome,Germany,Tesla
+2,Paris,IT,Shell
+38,Toronto,DE,Tesla
+23, Toronto ,US,Shell
+10,Berlin,LB,Shell
+46,Toronto,LB,Tesla
+40,Madrid,FRANCE,Shell
+42,Madrid,DE,Tesla
+48,Toronto,France,Shell
+13,Toronto,US,Shell
+25,Berlin,LB,FastCharge
